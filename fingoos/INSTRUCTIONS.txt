@@ -1,0 +1,154 @@
+========================================
+FINGOOS - Complete Setup Instructions
+========================================
+
+STEP 1: Install Required Software
+----------------------------------
+1. Python 3.8+
+   Download: https://www.python.org/downloads/
+   ✓ Check "Add Python to PATH" during installation
+
+2. Node.js 14+
+   Download: https://nodejs.org/
+   ✓ Install with default settings
+
+3. ngrok
+   Download: https://ngrok.com/download
+   ✓ Extract the ZIP file to a folder
+   ✓ Add ngrok.exe to your PATH, OR
+   ✓ Copy ngrok.exe to your FINGOOS folder
+
+
+STEP 2: Setup ngrok Account
+----------------------------
+1. Go to: https://dashboard.ngrok.com/signup
+2. Sign up (free account)
+3. Get your authtoken from: https://dashboard.ngrok.com/get-started/your-authtoken
+4. Double-click: SETUP_NGROK.bat
+5. Paste your authtoken when prompted
+
+
+STEP 3: Start the Application
+------------------------------
+You need to run 4 batch files in order:
+
+1. Double-click: START_BACKEND.bat
+   ✓ Wait for "Server running on http://localhost:5000"
+   ✓ Keep this window open!
+
+2. Double-click: START_FRONTEND.bat
+   ✓ Wait for browser to open automatically
+   ✓ Keep this window open!
+
+3. Double-click: START_NGROK_BACKEND.bat
+   ✓ Copy the HTTPS URL (e.g., https://abc123.ngrok.io)
+   ✓ Keep this window open!
+
+4. Double-click: START_NGROK_FRONTEND.bat
+   ✓ Copy the HTTPS URL (e.g., https://xyz456.ngrok.io)
+   ✓ This is your PUBLIC URL to share!
+   ✓ Keep this window open!
+
+
+STEP 4: Update Frontend with Backend URL
+-----------------------------------------
+1. Open these files in a text editor:
+   - frontend/src/components/Signup.js
+   - frontend/src/components/Login.js
+   - frontend/src/components/Dashboard.js
+   - frontend/src/components/StudyMaterials.js
+   - frontend/src/components/AI.js
+   - frontend/src/components/Quiz.js
+   - frontend/src/components/Progress.js
+
+2. Find this line in each file:
+   const API_URL = 'http://localhost:5000';
+
+3. Replace with your backend ngrok URL:
+   const API_URL = 'https://abc123.ngrok.io';
+   (Use YOUR actual URL from Step 3.3)
+
+4. Save all files
+
+5. Refresh your browser
+
+
+STEP 5: Share Your Public URL
+------------------------------
+Share the frontend ngrok URL from Step 3.4:
+https://xyz456.ngrok.io
+
+Anyone can access it from anywhere!
+
+
+TROUBLESHOOTING
+---------------
+Problem: "python is not recognized"
+Solution: Reinstall Python and check "Add to PATH"
+
+Problem: "npm is not recognized"
+Solution: Reinstall Node.js
+
+Problem: "ngrok is not recognized"
+Solution: 
+- Copy ngrok.exe to your FINGOOS folder, OR
+- Add ngrok folder to Windows PATH
+
+Problem: Backend won't start
+Solution: 
+- Make sure Python is installed
+- Run: pip install Flask Flask-CORS Werkzeug
+
+Problem: Frontend won't start
+Solution:
+- Make sure Node.js is installed
+- Delete node_modules folder
+- Run START_FRONTEND.bat again
+
+Problem: ngrok says "command not found"
+Solution:
+- Download ngrok from https://ngrok.com/download
+- Extract and copy ngrok.exe to FINGOOS folder
+
+Problem: "Failed to authenticate"
+Solution:
+- Run SETUP_NGROK.bat again
+- Make sure you copied the full authtoken
+
+
+IMPORTANT NOTES
+---------------
+✓ Keep all 4 windows open during demo
+✓ ngrok URLs change each time you restart
+✓ Free tier has 2-hour session limit
+✓ Update frontend with new backend URL each time
+
+
+FOR DEMO/VIVA
+-------------
+1. Start all 4 batch files 10 minutes before
+2. Get your ngrok URLs
+3. Update frontend with backend URL
+4. Test everything works
+5. Share frontend URL with evaluators
+
+
+QUICK REFERENCE
+---------------
+Backend Local:     http://localhost:5000
+Frontend Local:    http://localhost:3000
+Backend Public:    https://abc123.ngrok.io (your URL)
+Frontend Public:   https://xyz456.ngrok.io (your URL)
+
+
+NEED HELP?
+----------
+See these files:
+- NGROK_QUICK_START.md
+- NGROK_SETUP.md
+- RUN_PROJECT.md
+
+
+========================================
+Made with ❤️ for Students
+========================================

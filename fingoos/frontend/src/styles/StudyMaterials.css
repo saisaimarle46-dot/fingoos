@@ -1,0 +1,66 @@
+.study-materials-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.header-section {
+  text-align: center;
+  padding: 30px;
+}
+
+.header-section h1 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.header-section p {
+  color: #666;
+  font-size: 18px;
+}
+
+.loading-message {
+  text-align: center;
+  padding: 40px;
+  color: white;
+  font-size: 20px;
+}
+
+.materials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.material-card {
+  padding: 25px;
+}
+
+.material-card h3 {
+  color: #667eea;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.material-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.material-link {
+  display: block;
+  padding: 12px 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #333;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.material-link:hover {
+  background: #667eea;
+  color: white;
+  border-color: #667eea;
+  transform: translateX(5px);
+}
